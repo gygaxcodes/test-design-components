@@ -1,0 +1,79 @@
+{
+  "_description": "Border radius tokens for rounded corners.",
+
+  "radius": {
+    "none": {
+      "value": "0px",
+      "description": "No rounding. Sharp corners."
+    },
+    "sm": {
+      "value": "4px",
+      "description": "Small rounding. Badges, chips."
+    },
+    "md": {
+      "value": "6px",
+      "description": "Medium rounding. Buttons, inputs."
+    },
+    "lg": {
+      "value": "8px",
+      "description": "Large rounding. Cards, modals."
+    },
+    "xl": {
+      "value": "12px",
+      "description": "Extra large rounding. Feature cards."
+    },
+    "2xl": {
+      "value": "16px",
+      "description": "Very large rounding."
+    },
+    "3xl": {
+      "value": "24px",
+      "description": "Maximum rounding for rectangles."
+    },
+    "full": {
+      "value": "9999px",
+      "description": "Fully rounded. Pills, avatars, circular buttons."
+    }
+  },
+
+  "componentRadius": {
+    "_description": "Pre-assigned radii for specific components.",
+    
+    "button": {
+      "value": "6px",
+      "description": "Default button radius."
+    },
+    "buttonPill": {
+      "value": "9999px",
+      "description": "Pill-shaped button radius."
+    },
+    "input": {
+      "value": "6px",
+      "description": "Input field radius."
+    },
+    "card": {
+      "value": "8px",
+      "description": "Card radius."
+    },
+    "modal": {
+      "value": "12px",
+      "description": "Modal/dialog radius."
+    },
+    "badge": {
+      "value": "4px",
+      "description": "Badge radius."
+    },
+    "avatar": {
+      "value": "9999px",
+      "description": "Avatar (circular) radius."
+    },
+    "tooltip": {
+      "value": "4px",
+      "description": "Tooltip radius."
+    },
+    "dropdown": {
+      "value": "8px",
+      "description": "Dropdown menu radius."
+    }
+  }
+}

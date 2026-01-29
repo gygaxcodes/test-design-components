@@ -1,0 +1,205 @@
+{
+  "_description": "Color tokens for the design system. Update values from Figma.",
+  
+  "brand": {
+    "primary": {
+      "value": "#2563EB",
+      "description": "Primary brand color. Use for main CTAs, links, active states."
+    },
+    "primaryHover": {
+      "value": "#1D4ED8",
+      "description": "Primary hover state."
+    },
+    "primaryActive": {
+      "value": "#1E40AF",
+      "description": "Primary active/pressed state."
+    },
+    "secondary": {
+      "value": "#64748B",
+      "description": "Secondary brand color. Use for secondary actions."
+    },
+    "secondaryHover": {
+      "value": "#475569",
+      "description": "Secondary hover state."
+    },
+    "secondaryActive": {
+      "value": "#334155",
+      "description": "Secondary active/pressed state."
+    }
+  },
+
+  "neutral": {
+    "white": {
+      "value": "#FFFFFF",
+      "description": "Pure white. Backgrounds, cards."
+    },
+    "gray50": {
+      "value": "#F8FAFC",
+      "description": "Lightest gray. Page backgrounds."
+    },
+    "gray100": {
+      "value": "#F1F5F9",
+      "description": "Light gray. Subtle backgrounds, hover states."
+    },
+    "gray200": {
+      "value": "#E2E8F0",
+      "description": "Borders, dividers."
+    },
+    "gray300": {
+      "value": "#CBD5E1",
+      "description": "Disabled borders."
+    },
+    "gray400": {
+      "value": "#94A3B8",
+      "description": "Placeholder text."
+    },
+    "gray500": {
+      "value": "#64748B",
+      "description": "Secondary text."
+    },
+    "gray600": {
+      "value": "#475569",
+      "description": "Body text (light mode)."
+    },
+    "gray700": {
+      "value": "#334155",
+      "description": "Headings, emphasis."
+    },
+    "gray800": {
+      "value": "#1E293B",
+      "description": "High contrast text."
+    },
+    "gray900": {
+      "value": "#0F172A",
+      "description": "Maximum contrast, near-black."
+    },
+    "black": {
+      "value": "#000000",
+      "description": "Pure black. Use sparingly."
+    }
+  },
+
+  "semantic": {
+    "success": {
+      "value": "#22C55E",
+      "description": "Success states, confirmations."
+    },
+    "successLight": {
+      "value": "#DCFCE7",
+      "description": "Success backgrounds."
+    },
+    "successDark": {
+      "value": "#16A34A",
+      "description": "Success text, icons."
+    },
+    "warning": {
+      "value": "#F59E0B",
+      "description": "Warning states, cautions."
+    },
+    "warningLight": {
+      "value": "#FEF3C7",
+      "description": "Warning backgrounds."
+    },
+    "warningDark": {
+      "value": "#D97706",
+      "description": "Warning text, icons."
+    },
+    "error": {
+      "value": "#EF4444",
+      "description": "Error states, destructive actions."
+    },
+    "errorLight": {
+      "value": "#FEE2E2",
+      "description": "Error backgrounds."
+    },
+    "errorDark": {
+      "value": "#DC2626",
+      "description": "Error text, icons."
+    },
+    "info": {
+      "value": "#3B82F6",
+      "description": "Informational states."
+    },
+    "infoLight": {
+      "value": "#DBEAFE",
+      "description": "Info backgrounds."
+    },
+    "infoDark": {
+      "value": "#2563EB",
+      "description": "Info text, icons."
+    }
+  },
+
+  "background": {
+    "page": {
+      "value": "#F8FAFC",
+      "description": "Main page background."
+    },
+    "card": {
+      "value": "#FFFFFF",
+      "description": "Card, modal backgrounds."
+    },
+    "elevated": {
+      "value": "#FFFFFF",
+      "description": "Elevated surfaces (dropdowns, popovers)."
+    },
+    "muted": {
+      "value": "#F1F5F9",
+      "description": "Muted/subtle backgrounds."
+    }
+  },
+
+  "text": {
+    "primary": {
+      "value": "#0F172A",
+      "description": "Primary text, headings."
+    },
+    "secondary": {
+      "value": "#475569",
+      "description": "Secondary text, descriptions."
+    },
+    "muted": {
+      "value": "#64748B",
+      "description": "Muted text, labels."
+    },
+    "placeholder": {
+      "value": "#94A3B8",
+      "description": "Placeholder text in inputs."
+    },
+    "disabled": {
+      "value": "#CBD5E1",
+      "description": "Disabled text."
+    },
+    "inverse": {
+      "value": "#FFFFFF",
+      "description": "Text on dark backgrounds."
+    },
+    "link": {
+      "value": "#2563EB",
+      "description": "Link text."
+    },
+    "linkHover": {
+      "value": "#1D4ED8",
+      "description": "Link hover state."
+    }
+  },
+
+  "border": {
+    "default": {
+      "value": "#E2E8F0",
+      "description": "Default borders."
+    },
+    "muted": {
+      "value": "#F1F5F9",
+      "description": "Subtle borders."
+    },
+    "emphasis": {
+      "value": "#CBD5E1",
+      "description": "Emphasized borders."
+    },
+    "focus": {
+      "value": "#2563EB",
+      "description": "Focus ring color."
+    }
+  }
+}

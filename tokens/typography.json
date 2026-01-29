@@ -1,0 +1,198 @@
+{
+  "_description": "Typography tokens. Update from Figma.",
+
+  "fontFamily": {
+    "sans": {
+      "value": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "description": "Primary font for UI text."
+    },
+    "mono": {
+      "value": "'JetBrains Mono', 'Fira Code', 'Consolas', monospace",
+      "description": "Monospace font for code."
+    }
+  },
+
+  "fontSize": {
+    "xs": {
+      "value": "12px",
+      "lineHeight": "16px",
+      "description": "Extra small. Captions, helper text."
+    },
+    "sm": {
+      "value": "14px",
+      "lineHeight": "20px",
+      "description": "Small. Secondary text, labels."
+    },
+    "base": {
+      "value": "16px",
+      "lineHeight": "24px",
+      "description": "Base size. Body text, inputs."
+    },
+    "lg": {
+      "value": "18px",
+      "lineHeight": "28px",
+      "description": "Large. Lead paragraphs."
+    },
+    "xl": {
+      "value": "20px",
+      "lineHeight": "28px",
+      "description": "Extra large. Small headings."
+    },
+    "2xl": {
+      "value": "24px",
+      "lineHeight": "32px",
+      "description": "Heading 4."
+    },
+    "3xl": {
+      "value": "30px",
+      "lineHeight": "36px",
+      "description": "Heading 3."
+    },
+    "4xl": {
+      "value": "36px",
+      "lineHeight": "40px",
+      "description": "Heading 2."
+    },
+    "5xl": {
+      "value": "48px",
+      "lineHeight": "48px",
+      "description": "Heading 1."
+    },
+    "6xl": {
+      "value": "60px",
+      "lineHeight": "60px",
+      "description": "Display text."
+    }
+  },
+
+  "fontWeight": {
+    "normal": {
+      "value": "400",
+      "description": "Regular weight. Body text."
+    },
+    "medium": {
+      "value": "500",
+      "description": "Medium weight. Labels, emphasis."
+    },
+    "semibold": {
+      "value": "600",
+      "description": "Semibold. Subheadings, buttons."
+    },
+    "bold": {
+      "value": "700",
+      "description": "Bold. Headings."
+    }
+  },
+
+  "letterSpacing": {
+    "tight": {
+      "value": "-0.025em",
+      "description": "Tight spacing. Large headings."
+    },
+    "normal": {
+      "value": "0",
+      "description": "Normal spacing. Body text."
+    },
+    "wide": {
+      "value": "0.025em",
+      "description": "Wide spacing. All caps, labels."
+    }
+  },
+
+  "textStyles": {
+    "_description": "Pre-defined text style combinations. Use these directly.",
+    
+    "display": {
+      "fontSize": "60px",
+      "lineHeight": "60px",
+      "fontWeight": "700",
+      "letterSpacing": "-0.025em",
+      "description": "Hero/display text."
+    },
+    "h1": {
+      "fontSize": "48px",
+      "lineHeight": "48px",
+      "fontWeight": "700",
+      "letterSpacing": "-0.025em",
+      "description": "Page titles."
+    },
+    "h2": {
+      "fontSize": "36px",
+      "lineHeight": "40px",
+      "fontWeight": "700",
+      "letterSpacing": "-0.025em",
+      "description": "Section headings."
+    },
+    "h3": {
+      "fontSize": "30px",
+      "lineHeight": "36px",
+      "fontWeight": "600",
+      "letterSpacing": "0",
+      "description": "Subsection headings."
+    },
+    "h4": {
+      "fontSize": "24px",
+      "lineHeight": "32px",
+      "fontWeight": "600",
+      "letterSpacing": "0",
+      "description": "Card headings."
+    },
+    "h5": {
+      "fontSize": "20px",
+      "lineHeight": "28px",
+      "fontWeight": "600",
+      "letterSpacing": "0",
+      "description": "Small headings."
+    },
+    "bodyLg": {
+      "fontSize": "18px",
+      "lineHeight": "28px",
+      "fontWeight": "400",
+      "letterSpacing": "0",
+      "description": "Lead paragraphs."
+    },
+    "body": {
+      "fontSize": "16px",
+      "lineHeight": "24px",
+      "fontWeight": "400",
+      "letterSpacing": "0",
+      "description": "Default body text."
+    },
+    "bodySm": {
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": "400",
+      "letterSpacing": "0",
+      "description": "Secondary body text."
+    },
+    "caption": {
+      "fontSize": "12px",
+      "lineHeight": "16px",
+      "fontWeight": "400",
+      "letterSpacing": "0",
+      "description": "Captions, helper text."
+    },
+    "label": {
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": "500",
+      "letterSpacing": "0",
+      "description": "Form labels."
+    },
+    "button": {
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": "600",
+      "letterSpacing": "0",
+      "description": "Button text."
+    },
+    "code": {
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": "400",
+      "letterSpacing": "0",
+      "fontFamily": "mono",
+      "description": "Inline code."
+    }
+  }
+}

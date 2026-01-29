@@ -1,0 +1,170 @@
+{
+  "_description": "Spacing scale for margins, paddings, and gaps. Based on 4px base unit.",
+
+  "space": {
+    "0": {
+      "value": "0px",
+      "description": "No spacing."
+    },
+    "0.5": {
+      "value": "2px",
+      "description": "Hairline spacing."
+    },
+    "1": {
+      "value": "4px",
+      "description": "Minimal spacing. Icon gaps."
+    },
+    "1.5": {
+      "value": "6px",
+      "description": "Tight spacing."
+    },
+    "2": {
+      "value": "8px",
+      "description": "Small spacing. Inline elements."
+    },
+    "2.5": {
+      "value": "10px",
+      "description": "Small-medium spacing."
+    },
+    "3": {
+      "value": "12px",
+      "description": "Medium-small spacing. Button padding."
+    },
+    "3.5": {
+      "value": "14px",
+      "description": "Medium spacing."
+    },
+    "4": {
+      "value": "16px",
+      "description": "Default spacing. Card padding, form gaps."
+    },
+    "5": {
+      "value": "20px",
+      "description": "Medium-large spacing."
+    },
+    "6": {
+      "value": "24px",
+      "description": "Large spacing. Section padding."
+    },
+    "7": {
+      "value": "28px",
+      "description": "Large spacing."
+    },
+    "8": {
+      "value": "32px",
+      "description": "Extra large spacing. Component gaps."
+    },
+    "9": {
+      "value": "36px",
+      "description": "Extra large spacing."
+    },
+    "10": {
+      "value": "40px",
+      "description": "Section spacing."
+    },
+    "12": {
+      "value": "48px",
+      "description": "Large section spacing."
+    },
+    "14": {
+      "value": "56px",
+      "description": "Large section spacing."
+    },
+    "16": {
+      "value": "64px",
+      "description": "Page section spacing."
+    },
+    "20": {
+      "value": "80px",
+      "description": "Large page section spacing."
+    },
+    "24": {
+      "value": "96px",
+      "description": "Hero/feature spacing."
+    },
+    "32": {
+      "value": "128px",
+      "description": "Maximum spacing."
+    }
+  },
+
+  "componentSpacing": {
+    "_description": "Pre-defined spacing for common use cases.",
+    
+    "buttonPaddingX": {
+      "sm": "12px",
+      "md": "16px",
+      "lg": "24px",
+      "description": "Horizontal button padding by size."
+    },
+    "buttonPaddingY": {
+      "sm": "6px",
+      "md": "8px",
+      "lg": "12px",
+      "description": "Vertical button padding by size."
+    },
+    "inputPaddingX": {
+      "value": "12px",
+      "description": "Input horizontal padding."
+    },
+    "inputPaddingY": {
+      "value": "8px",
+      "description": "Input vertical padding."
+    },
+    "cardPadding": {
+      "sm": "16px",
+      "md": "24px",
+      "lg": "32px",
+      "description": "Card internal padding."
+    },
+    "formGap": {
+      "value": "16px",
+      "description": "Gap between form fields."
+    },
+    "sectionGap": {
+      "value": "48px",
+      "description": "Gap between page sections."
+    },
+    "stackGap": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px",
+      "description": "Vertical stack gaps."
+    },
+    "inlineGap": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "12px",
+      "lg": "16px",
+      "description": "Horizontal inline gaps."
+    }
+  },
+
+  "layout": {
+    "containerMaxWidth": {
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px",
+      "2xl": "1536px",
+      "description": "Max-width for containers."
+    },
+    "containerPadding": {
+      "mobile": "16px",
+      "tablet": "24px",
+      "desktop": "32px",
+      "description": "Horizontal page padding."
+    },
+    "sidebarWidth": {
+      "collapsed": "64px",
+      "expanded": "256px",
+      "description": "Sidebar widths."
+    },
+    "navbarHeight": {
+      "value": "64px",
+      "description": "Top navbar height."
+    }
+  }
+}

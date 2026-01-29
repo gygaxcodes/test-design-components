@@ -1,0 +1,74 @@
+{
+  "_description": "Shadow tokens for elevation and depth.",
+
+  "shadow": {
+    "none": {
+      "value": "none",
+      "description": "No shadow."
+    },
+    "xs": {
+      "value": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+      "description": "Subtle shadow. Buttons, inputs."
+    },
+    "sm": {
+      "value": "0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1)",
+      "description": "Small shadow. Cards, dropdowns."
+    },
+    "md": {
+      "value": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)",
+      "description": "Medium shadow. Elevated cards, popovers."
+    },
+    "lg": {
+      "value": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1)",
+      "description": "Large shadow. Modals, dialogs."
+    },
+    "xl": {
+      "value": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)",
+      "description": "Extra large shadow. Floating elements."
+    },
+    "2xl": {
+      "value": "0 25px 50px -12px rgba(0, 0, 0, 0.25)",
+      "description": "Maximum shadow. Hero images, featured content."
+    },
+    "inner": {
+      "value": "inset 0 2px 4px 0 rgba(0, 0, 0, 0.05)",
+      "description": "Inner shadow. Pressed states, inset inputs."
+    }
+  },
+
+  "elevation": {
+    "_description": "Semantic elevation levels. Maps shadows to UI layers.",
+    
+    "surface": {
+      "shadow": "none",
+      "description": "Base surface level. Page background."
+    },
+    "raised": {
+      "shadow": "sm",
+      "description": "Slightly raised. Cards, panels."
+    },
+    "overlay": {
+      "shadow": "md",
+      "description": "Overlaying content. Dropdowns, tooltips."
+    },
+    "modal": {
+      "shadow": "lg",
+      "description": "Modal dialogs, drawers."
+    },
+    "popover": {
+      "shadow": "xl",
+      "description": "Popovers, floating menus."
+    }
+  },
+
+  "focusRing": {
+    "default": {
+      "value": "0 0 0 2px #FFFFFF, 0 0 0 4px #2563EB",
+      "description": "Default focus ring for accessibility."
+    },
+    "error": {
+      "value": "0 0 0 2px #FFFFFF, 0 0 0 4px #EF4444",
+      "description": "Focus ring for error states."
+    }
+  }
+}
